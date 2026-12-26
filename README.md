@@ -1,4 +1,4 @@
-# TechWithRoxanne-
+# TechwithRoxanne
 My GitHub profile README
 
 <div align="center">
@@ -20,14 +20,14 @@ class Nimisha:
     education = "B.Tech CSE | Banasthali Vidyapith"
     role = "Aspiring Software Developer"
 
-    learning = ["C", "Data Structures & Algorithms"]
+    learning = ["C/C++", "Data Structures & Algorithms"]
     interests = [
         "Software Development",
         "Artificial Intelligence",
         "Technology & Innovation"
     ]
 
-    communities = ["ACM Student Chapter", "E-Cell"]
+    communities = ["ACM Student Chapter"]
 
     goal = "Build meaningful technology and grow as a developer"
 ```
@@ -49,8 +49,10 @@ class Nimisha:
 - 🥉 3rd Place – ChatGPT Usage Pattern Analysis, ML Bootcamp.
 - 🏅 Top 10 – UDGAM 2026.
 - 🎨 Research Poster Presenter – WACIIS 2026.
+
+## 🏆 Position and Responsibility
 - 👩‍💻 ACM Student Chapter – Content & Documentation Team.
-- 🚀 E-Cell Member.
+
 
 ## 📊 GitHub Stats
 
