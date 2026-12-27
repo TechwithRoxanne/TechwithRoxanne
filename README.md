@@ -17,17 +17,17 @@ My GitHub profile README
 
 ```python
 class Nimisha:
-    education = "B.Tech CSE | Banasthali Vidyapith"
+    education = "B.Tech CSE | Banasthali Vidyapith | 2029"
     role = "Aspiring Software Developer"
 
-    learning = ["C/C++", "Data Structures & Algorithms"]
+    Programming = ["C" ,"C++", "Java", "Python", "Data Structures & Algorithms"]
     interests = [
         "Software Development",
         "Artificial Intelligence",
         "Technology & Innovation"
     ]
 
-    communities = ["ACM Student Chapter"]
+    communities = ["ACM Student Chapter Banasthali Vidyapith: Content & Documentation"]
 
     goal = "Build meaningful technology and grow as a developer"
 ```
@@ -37,6 +37,9 @@ class Nimisha:
 **Currently Learning**
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Tools & Technologies**
 
@@ -45,10 +48,10 @@ class Nimisha:
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 🏆 Achievements & Involvement
-
-- 🥉 3rd Place – ChatGPT Usage Pattern Analysis, ML Bootcamp.
-- 🏅 Top 10 – UDGAM 2026.
-- 🎨 Research Poster Presenter – WACIIS 2026.
+- 🥇 1st Place: Domino’s x Headspace Challenge (team)
+- 🥉 3rd Place – ChatGPT Usage Pattern Analysis, ML Bootcamp
+- 🏅 Top 10 – UDGAM 2026
+- 🎨 Research Poster Presenter – WACIIS 2026
 
 ## 🏆 Position and Responsibility
 - 👩‍💻 ACM Student Chapter – Content & Documentation Team.
@@ -78,7 +81,6 @@ class Nimisha:
 
 <div align="center">
 
-### ✨ Learn. Build. Experiment. Repeat.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776A8,50:243B55,100:141E30&height=100&section=footer" width="100%" alt="footer" />
 
